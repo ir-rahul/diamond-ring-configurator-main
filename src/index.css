@@ -1,0 +1,116 @@
+html,
+body {
+    width: 100%;
+    height: 100%;
+}
+
+#root {
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at center, #ffffff 0%, #ffffff 100%);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* flex-direction: ; */
+
+}
+
+:root {
+    --border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+
+.main {
+    width: 80%;
+    height: 80%;
+    display: flex;
+    gap: 2%;
+    /* background-color: green; */
+
+}
+
+.main>div {
+    width: 100%;
+
+}
+
+.main>div:nth-child(1) {
+    background: radial-gradient(ellipse at 48% 42%, #FEFEFD 0%, #F3F0EC 38%, #E8E2DB 100%);
+    border: var(--border);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.main>div:nth-child(2) {
+    max-width: 50%;
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #4a3335;
+    border: var(--border);
+    border-radius: 12px;
+    backdrop-filter: blur(10px);
+    padding: 20px;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.shape>div {
+    display: flex;
+    gap: 10px;
+}
+
+.shape>div>button,
+.head>button,
+.head-color>button,
+.shank>button,
+.shank-color>button {
+    background-color: #FFFFFF;
+    min-width: fit-content;
+    width: 5vw;
+    max-width: 10vh;
+
+
+    height: 5vw;
+
+    border: var(--border);
+
+}
+
+.shape>div>button:focus,
+.head button:focus,
+.head-color button:focus,
+.shank>button:focus,
+.shank-color>button:focus {
+    background-color: #F8F8F8;
+    border: 2px solid gray;
+}
+
+
+
+/* .top div {
+
+    width: 50%;
+    margin: 1vw 0;
+
+    background-color: green;
+} */
+
+/* .bottom div {
+
+    width: 50%;
+    margin: 1vw 0;
+
+    background-color: yellow;
+} */
+
+/* .materials div {
+
+    width: 50%;
+    margin: 1vw 0;
+
+    background-color: orange;
+} */
